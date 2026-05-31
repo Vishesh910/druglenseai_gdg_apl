@@ -1,0 +1,6 @@
+{
+  "name": "MediIntel AI",
+  "description": "MediIntel AI is an advanced pharmaceutical intelligence and medicine cost optimization assistant designed to analyze formulations and verify safe, cheaper bioequivalent alternatives.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
